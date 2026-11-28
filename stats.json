@@ -1,9 +1,9 @@
 {
- "updated_at": "28.11.2026 21:10 МСК",
+ "updated_at": "28.11.2026 21:40 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
-  "messages": 10301,
+  "messages": 10306,
   "commands_total": 400,
   "top_commands": [
    {
@@ -62,7 +62,7 @@
    },
    {
     "name": "Νουρασύλ Λ.",
-    "value": 922
+    "value": 926
    },
    {
     "name": "Марина К.",
@@ -70,7 +70,7 @@
    },
    {
     "name": "Бекжан С.",
-    "value": 706
+    "value": 707
    },
    {
     "name": "Леха В.",
