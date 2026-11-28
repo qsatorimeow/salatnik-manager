@@ -1,10 +1,10 @@
 {
- "updated_at": "28.11.2026 21:40 МСК",
+ "updated_at": "28.11.2026 22:10 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
-  "messages": 10306,
-  "commands_total": 400,
+  "messages": 10313,
+  "commands_total": 403,
   "top_commands": [
    {
     "name": "zov",
@@ -50,7 +50,7 @@
   "top_active": [
    {
     "name": "Алексей Б.",
-    "value": 2877
+    "value": 2884
    },
    {
     "name": "Фармин М.",
