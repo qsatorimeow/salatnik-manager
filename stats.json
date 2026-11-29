@@ -1,14 +1,14 @@
 {
- "updated_at": "29.11.2026 09:40 МСК",
+ "updated_at": "29.11.2026 10:10 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
-  "messages": 10352,
-  "commands_total": 403,
+  "messages": 10377,
+  "commands_total": 404,
   "top_commands": [
    {
     "name": "zov",
-    "value": 51
+    "value": 52
    },
    {
     "name": "getid",
@@ -50,19 +50,19 @@
   "top_active": [
    {
     "name": "Алексей Б.",
-    "value": 2889
+    "value": 2892
    },
    {
     "name": "Фармин М.",
-    "value": 2359
+    "value": 2364
    },
    {
     "name": "Axel S.",
-    "value": 1009
+    "value": 1017
    },
    {
     "name": "Νουρασύλ Λ.",
-    "value": 929
+    "value": 936
    },
    {
     "name": "Марина К.",
@@ -74,7 +74,7 @@
    },
    {
     "name": "Леха В.",
-    "value": 687
+    "value": 689
    },
    {
     "name": "Игорь Г.",
@@ -92,7 +92,7 @@
   "top_coins": [
    {
     "name": "Фармин М.",
-    "value": 113218
+    "value": 113669
    },
    {
     "name": "Блейз К.",
@@ -108,11 +108,11 @@
    },
    {
     "name": "Axel S.",
-    "value": 20074
+    "value": 20532
    },
    {
     "name": "Алексей Б.",
-    "value": 8492
+    "value": 8760
    },
    {
     "name": "Игорь Г.",
@@ -161,15 +161,15 @@
     "value": 4
    },
    {
+    "name": "Леха В.",
+    "value": 4
+   },
+   {
     "name": "Блейз К.",
     "value": 3
    },
    {
     "name": "Бекжан С.",
-    "value": 3
-   },
-   {
-    "name": "Леха В.",
     "value": 3
    }
   ]
