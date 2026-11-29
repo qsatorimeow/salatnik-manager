@@ -1,9 +1,9 @@
 {
- "updated_at": "29.11.2026 16:39 МСК",
+ "updated_at": "29.11.2026 17:09 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
-  "messages": 10450,
+  "messages": 10452,
   "commands_total": 408,
   "top_commands": [
    {
@@ -62,7 +62,7 @@
    },
    {
     "name": "Νουρασύλ Λ.",
-    "value": 946
+    "value": 948
    },
    {
     "name": "Марина К.",
