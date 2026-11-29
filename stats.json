@@ -1,10 +1,10 @@
 {
- "updated_at": "29.11.2026 18:39 МСК",
+ "updated_at": "29.11.2026 19:09 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
-  "messages": 10478,
-  "commands_total": 412,
+  "messages": 10494,
+  "commands_total": 413,
   "top_commands": [
    {
     "name": "zov",
@@ -43,14 +43,14 @@
     "value": 12
    },
    {
-    "name": "top",
+    "name": "nlist",
     "value": 10
    }
   ],
   "top_active": [
    {
     "name": "Алексей Б.",
-    "value": 2906
+    "value": 2909
    },
    {
     "name": "Фармин М.",
@@ -58,7 +58,7 @@
    },
    {
     "name": "Axel S.",
-    "value": 1044
+    "value": 1055
    },
    {
     "name": "Νουρασύλ Λ.",
@@ -66,7 +66,7 @@
    },
    {
     "name": "Марина К.",
-    "value": 748
+    "value": 750
    },
    {
     "name": "Бекжан С.",
@@ -92,7 +92,7 @@
   "top_coins": [
    {
     "name": "Фармин М.",
-    "value": 113830
+    "value": 113992
    },
    {
     "name": "Блейз К.",
@@ -108,11 +108,11 @@
    },
    {
     "name": "Axel S.",
-    "value": 20532
+    "value": 20932
    },
    {
     "name": "Алексей Б.",
-    "value": 8760
+    "value": 10878
    },
    {
     "name": "Игорь Г.",
@@ -138,7 +138,7 @@
    },
    {
     "name": "Фармин М.",
-    "value": 12
+    "value": 13
    },
    {
     "name": "Марина К.",
