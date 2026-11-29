@@ -1,10 +1,10 @@
 {
- "updated_at": "29.11.2026 13:10 МСК",
+ "updated_at": "29.11.2026 14:10 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
   "messages": 10390,
-  "commands_total": 404,
+  "commands_total": 406,
   "top_commands": [
    {
     "name": "zov",
@@ -19,11 +19,11 @@
     "value": 30
    },
    {
-    "name": "staff",
-    "value": 20
+    "name": "stats",
+    "value": 21
    },
    {
-    "name": "stats",
+    "name": "staff",
     "value": 20
    },
    {
@@ -92,7 +92,7 @@
   "top_coins": [
    {
     "name": "Фармин М.",
-    "value": 113669
+    "value": 113830
    },
    {
     "name": "Блейз К.",
@@ -104,7 +104,7 @@
    },
    {
     "name": "Марина К.",
-    "value": 21876
+    "value": 25234
    },
    {
     "name": "Axel S.",
