@@ -1,9 +1,9 @@
 {
- "updated_at": "30.11.2026 15:59 МСК",
+ "updated_at": "30.11.2026 16:29 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
-  "messages": 10832,
+  "messages": 10860,
   "commands_total": 417,
   "top_commands": [
    {
@@ -50,19 +50,19 @@
   "top_active": [
    {
     "name": "Алексей Б.",
-    "value": 3019
+    "value": 3022
    },
    {
     "name": "Фармин М.",
-    "value": 2423
+    "value": 2431
    },
    {
     "name": "Axel S.",
-    "value": 1097
+    "value": 1098
    },
    {
     "name": "Νουρασύλ Λ.",
-    "value": 974
+    "value": 978
    },
    {
     "name": "Марина К.",
@@ -70,15 +70,15 @@
    },
    {
     "name": "Бекжан С.",
-    "value": 729
+    "value": 730
    },
    {
     "name": "Леха В.",
-    "value": 714
+    "value": 724
    },
    {
     "name": "Игорь Г.",
-    "value": 531
+    "value": 532
    },
    {
     "name": "Amir A.",
