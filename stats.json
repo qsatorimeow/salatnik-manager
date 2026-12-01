@@ -1,9 +1,9 @@
 {
- "updated_at": "01.12.2026 08:49 МСК",
+ "updated_at": "01.12.2026 10:19 МСК",
  "salatnik": {
   "chats": 14,
   "users": 14,
-  "messages": 11157,
+  "messages": 11158,
   "commands_total": 425,
   "top_commands": [
    {
@@ -50,7 +50,7 @@
   "top_active": [
    {
     "name": "Алексей Б.",
-    "value": 3089
+    "value": 3090
    },
    {
     "name": "Фармин М.",
@@ -92,7 +92,7 @@
   "top_coins": [
    {
     "name": "Фармин М.",
-    "value": 114670
+    "value": 114748
    },
    {
     "name": "Блейз К.",
